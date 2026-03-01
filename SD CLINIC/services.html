@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Стоимость услуг - Клиника Традиционной Китайской Медицины "Сад Долголетия"</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body class="bg-white overflow-x-hidden font-montserrat">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md py-2" data-aos="fade-down" data-aos-duration="1000">
+        <div class="container mx-auto flex justify-between items-center px-4 sm:px-6 md:px-8">
+            <div class="text-red-custom flex items-center">
+                <img src="images/logo.png" alt="Логотип Сад Долголетия" class="h-8 w-8 mr-2">
+                <div class="flex flex-col">
+                    <span class="text-2xl font-semibold">Sad Dolgoletia</span>
+                    <span class="text-xs">Медицинский центр</span>
+                </div>
+            </div>
+            <div class="flex space-x-2 items-center" id="desktop-menu">
+                <a href="index.html" class="text-gray-700 hover:text-red-custom px-3 py-2">Главная</a>
+                <a href="about.html" class="text-gray-700 hover:text-red-custom px-3 py-2">О нас</a>
+                <a href="doctors.html" class="text-gray-700 hover:text-red-custom px-3 py-2">Врачи</a>
+                <a href="services.html" class="text-gray-700 hover:text-red-custom px-3 py-2">Стоимость услуг</a>
+                <a href="index.html#contacts" class="text-gray-700 hover:text-red-custom px-3 py-2">Контакты</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Breadcrumbs -->
+        <section class="py-4 bg-gray-100">
+            <div class="container mx-auto px-4 sm:px-6 md:px-8">
+                <p class="text-gray-600 text-sm"><a href="index.html" class="hover:underline">Главная</a> &gt; Стоимость услуг</p>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="py-16 bg-white" data-aos="fade-up" data-aos-duration="1000">
+            <div class="container mx-auto px-4 sm:px-6 md:px-8 max-w-4xl">
+                <h1 class="text-4xl font-bold text-red-custom mb-8 text-center">Стоимость услуг</h1>
+                
+                <div id="services-accordion" class="space-y-4">
+                    <!-- Service Item 1 -->
+                    <div class="bg-gray-100 rounded-lg shadow-md p-6">
+                        <div class="accordion-header text-xl font-semibold text-gray-800">
+                            1. Пульсовая диагностика
+                            <svg class="accordion-icon w-6 h-6 text-red-custom" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                        </div>
+                        <div class="accordion-content pt-4">
+                            <!-- No specific sub-services mentioned for this, but could be added -->
+                            <p class="text-gray-700">Цена: по запросу</p>
+                        </div>
+                    </div>
+
+                    <!-- Service Item 2 -->
+                    <div class="bg-gray-100 rounded-lg shadow-md p-6">
+                        <div class="accordion-header text-xl font-semibold text-gray-800">
+                            2. Акупунктура (иглотерапия)
+                            <svg class="accordion-icon w-6 h-6 text-red-custom" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                        </div>
+                        <div class="accordion-content pt-4">
+                            <ul class="list-disc list-inside space-y-2 text-gray-700">
+                                <li>Иглотерапия 1 сеанс: <span class="font-bold">7 500₸</span></li>
+                                <li>Иглотерапия без электростимуляции: <span class="font-bold">6 000₸</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Service Item 3 -->
+                    <div class="bg-gray-100 rounded-lg shadow-md p-6">
+                        <div class="accordion-header text-xl font-semibold text-gray-800">
+                            3. Массаж
+                            <svg class="accordion-icon w-6 h-6 text-red-custom" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                        </div>
+                        <div class="accordion-content pt-4">
+                            <ul class="list-disc list-inside space-y-2 text-gray-700">
+                                <li>Массаж общий: <span class="font-bold">от 8 000₸</span></li>
+                                <li>Массаж спины: <span class="font-bold">от 5 000₸</span></li>
+                                <li>Массаж шейно-воротниковой зоны: <span class="font-bold">от 4 000₸</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Service Item 4 -->
+                    <div class="bg-gray-100 rounded-lg shadow-md p-6">
+                        <div class="accordion-header text-xl font-semibold text-gray-800">
+                            4. Китайский массаж стоп
+                            <svg class="accordion-icon w-6 h-6 text-red-custom" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                        </div>
+                        <div class="accordion-content pt-4">
+                            <ul class="list-disc list-inside space-y-2 text-gray-700">
+                                <li>Полный комплекс: <span class="font-bold">6 000₸</span></li>
+                                <li>Экспресс-массаж: <span class="font-bold">4 000₸</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Service Item 5 -->
+                    <div class="bg-gray-100 rounded-lg shadow-md p-6">
+                        <div class="accordion-header text-xl font-semibold text-gray-800">
+                            5. Китайский массаж головы
+                            <svg class="accordion-icon w-6 h-6 text-red-custom" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                        </div>
+                        <div class="accordion-content pt-4">
+                            <ul class="list-disc list-inside space-y-2 text-gray-700">
+                                <li>Полный комплекс: <span class="font-bold">5 000₸</span></li>
+                                <li>Экспресс-массаж: <span class="font-bold">3 500₸</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Service Item 6 -->
+                    <div class="bg-gray-100 rounded-lg shadow-md p-6">
+                        <div class="accordion-header text-xl font-semibold text-gray-800">
+                            6. Вакуумная терапия (баночки)
+                            <svg class="accordion-icon w-6 h-6 text-red-custom" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                        </div>
+                        <div class="accordion-content pt-4">
+                            <ul class="list-disc list-inside space-y-2 text-gray-700">
+                                <li>1 зона: <span class="font-bold">3 000₸</span></li>
+                                <li>Полное обследование: <span class="font-bold">от 5 000₸</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Service Item 7 -->
+                    <div class="bg-gray-100 rounded-lg shadow-md p-6">
+                        <div class="accordion-header text-xl font-semibold text-gray-800">
+                            7. Кровопускание (хиджама)
+                            <svg class="accordion-icon w-6 h-6 text-red-custom" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                        </div>
+                        <div class="accordion-content pt-4">
+                            <ul class="list-disc list-inside space-y-2 text-gray-700">
+                                <li>1 точка: <span class="font-bold">2 000₸</span></li>
+                                <li>Комплекс: <span class="font-bold">от 10 000₸</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Service Item 8 -->
+                    <div class="bg-gray-100 rounded-lg shadow-md p-6">
+                        <div class="accordion-header text-xl font-semibold text-gray-800">
+                            8. Травяной сбор (отвар)
+                            <svg class="accordion-icon w-6 h-6 text-red-custom" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path></svg>
+                        </div>
+                        <div class="accordion-content pt-4">
+                            <p class="text-gray-700">Стоимость зависит от состава и объема, уточняйте у специалиста.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-red-custom text-white py-12" data-aos="fade-up" data-aos-duration="1000">
+        <div class="container mx-auto px-4 sm:px-6 md:px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+                <h3 class="text-xl font-bold mb-4">Сад Долголетия</h3>
+                <p>г. Астана, ул. Рыскулова 5</p>
+            </div>
+            <div>
+                <h3 class="text-xl font-bold mb-4">Контакты</h3>
+                <p>Телефон: +7 (708) 905 96 09</p>
+                <p>Email: med_center4@mail.ru</p>
+            </div>
+            <div>
+                <h3 class="text-xl font-bold mb-4">Мы в соцсетях</h3>
+                <div class="flex space-x-4">
+                    <a href="https://www.instagram.com/sad_dolgoletia/" class="hover:text-gold-custom" target="_blank"><img src="images/icon-social-facebook.png" alt="Facebook" class="w-6 h-6"></a>
+                    <a href="https://www.instagram.com/sad_dolgoletia/" class="hover:text-gold-custom" target="_blank"><img src="images/icon-social-instagram.png" alt="Instagram" class="w-6 h-6"></a>
+                    <a href="https://www.instagram.com/sad_dolgoletia/" class="hover:text-gold-custom" target="_blank"><img src="images/icon-social-twitter.png" alt="Twitter" class="w-6 h-6"></a>
+                </div>
+            </div>
+        </div>
+        <div class="container mx-auto px-4 sm:px-6 md:px-8 text-center mt-8 border-t border-white border-opacity-30 pt-8">
+            <p>© 2025 Sad dolgoletia | <a href="#" class="hover:underline">Пользовательское соглашение</a> | <a href="#" class="hover:underline">Политика конфиденциальности</a> | by Ulzhan Tamyzgazina</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+
+        document.querySelectorAll('.accordion-header').forEach(header => {
+            header.addEventListener('click', () => {
+                const content = header.nextElementSibling;
+                const icon = header.querySelector('.accordion-icon');
+
+                header.classList.toggle('active');
+                content.classList.toggle('active');
+
+                if (content.classList.contains('active')) {
+                    content.style.maxHeight = content.scrollHeight + 'px';
+                } else {
+                    content.style.maxHeight = '0';
+                }
+            });
+        });
+
+        // Highlight active page in navigation
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('#desktop-menu a');
+            const currentPath = window.location.pathname.split('/').pop();
+
+            navLinks.forEach(link => {
+                const linkPath = link.getAttribute('href').split('/').pop();
+                if (linkPath === currentPath || (currentPath === '' && linkPath === 'index.html')) {
+                    link.classList.add('text-red-custom', 'font-bold');
+                    link.classList.remove('hover:text-red-custom');
+                }
+            });
+        });
+    </script>
+</body>
+</html> 

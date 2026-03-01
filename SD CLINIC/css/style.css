@@ -1,0 +1,170 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #333333; 
+}
+.bg-red-custom {
+    background-color: #b71c1c; 
+}
+.text-red-custom {
+    color: #b71c1c;
+}
+.bg-gold-custom {
+    background-color: #d4af37; 
+}
+.text-gold-custom {
+    color: #d4af37;
+}
+
+nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    overflow: visible;
+}
+
+nav a {
+    color: #333333; /* Explicitly set to a dark gray for visibility */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #b71c1c; /* Turn red on hover */
+}
+
+/* General Form Styling */
+.auth-forms {
+    padding: 50px 0;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.auth-forms .container {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-toggle {
+    display: flex;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.form-toggle button {
+    flex: 1;
+    padding: 10px 15px;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+    font-size: 18px;
+    color: #555;
+    transition: all 0.3s ease;
+    border-bottom: 3px solid transparent;
+}
+
+.form-toggle button.active {
+    color: #b71c1c; /* Custom Red */
+    border-bottom-color: #b71c1c; /* Custom Red */
+}
+
+.form-container {
+    padding-top: 20px;
+}
+
+.form-container h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input[type="email"],
+.form-group input[type="password"],
+.form-group input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.form-group input[type="email"]:focus,
+.form-group input[type="password"]:focus,
+.form-group input[type="text"]:focus {
+    outline: none;
+    border-color: #b71c1c; /* Custom Red */
+    box-shadow: 0 0 5px rgba(183, 28, 28, 0.2);
+}
+
+.btn {
+    display: inline-block;
+    background-color: #b71c1c; /* Custom Red */
+    color: #ffffff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #8c1616; /* Darker Red */
+}
+
+.hidden {
+    display: none;
+}
+
+.calendar-day.has-slots {
+    background-color: #fee2e2; /* light red */
+    border-color: #ef4444; /* red-custom */
+    cursor: pointer;
+}
+.calendar-day.selected-day {
+    background-color: #ef4444; /* red-custom */
+    color: white;
+}
+.calendar-day.selected-day span {
+    color: white;
+}
+.calendar-day.selected-day.has-slots {
+    background-color: #ef4444; /* red-custom */
+    color: white;
+}
+
+.accordion-header {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+}
+.accordion-content.active {
+    max-height: 500px; /* Adjust as needed for content */
+}
+.accordion-icon {
+    transition: transform 0.3s ease-out;
+}
+.accordion-header.active .accordion-icon {
+    transform: rotate(45deg);
+} 
